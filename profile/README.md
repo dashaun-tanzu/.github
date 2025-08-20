@@ -1,7 +1,6 @@
 # 👋 Hi, I'm DaShaun
-
-Welcome to my GitHub profile!  
-I’m a **Spring Developer Advocate at Broadcom Tanzu** with a passion for helping developers succeed with **Spring, Cloud Foundry, and Kubernetes**.
+ 
+I’m a **Spring Developer Advocate at Broadcom Tanzu** I love my job, and I'm jazzed that you are here! I have a passion for helping developers succeed with **Spring, Cloud Foundry, and Kubernetes**.
 
 ## 🚀 What I Do
 - Advocate for the Spring ecosystem and help teams modernize their applications.
@@ -19,6 +18,9 @@ I’m a **Spring Developer Advocate at Broadcom Tanzu** with a passion for helpi
 - ⚡ Cloud Foundry & Tanzu Platform
 - 🧩 OpenRewrite for continuous migration
 - 🧠 Exploring AI/ML integrations with Spring
+- 📕Redis / Redis Enterprise
+- 💎🔥Gemfire
+- 🐇RabbitMQ
 
 ## ✨ What Drives Me
 I love helping developers move faster with confidence. Whether it’s **modernizing legacy systems**, **cutting runtime costs**, or **unlocking developer joy**, I’m all about making technology approachable and impactful.
